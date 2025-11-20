@@ -10,7 +10,7 @@ async function main() {
     createAdmin();
     createZona();
     app.listen(3000, '0.0.0.0', () => {
-      console.log("server listen on http://192.168.1.158:3000/");
+      console.log("server listen on http://192.168.137.10:3000/");
     });
   } catch (error) {
     console.log("Unable to connect to the datatabase", error);
